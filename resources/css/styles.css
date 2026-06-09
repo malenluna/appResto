@@ -6,11 +6,62 @@
 }
 
 header {
+   position: relative;
    height: var(--alturaHeader);
-   background-color: blue;
+   background-color: rgb(194, 194, 245);
+}
+.textoBienvenida {
+    position: absolute;
+    bottom: 50px;
+    width: 90%;
+    left: 5%; 
+    
+}
+.buscador {
+    display: flex;
+    position: absolute;
+    bottom:-30px;
+    right: 10%;
+
+    height: 60px;
+    width: 80%;
+    background-color: rgb(228, 230, 136);
+
+    i {
+    height: 60px;
+    width: 60px;
+    display: grid;
+    place-items: center;
+    background-color: rgb(175, 240, 236);
+    }
+    input[type="text"] {
+        flex: 1;
+        height: 100%;
+        padding: 0 20px;
+    }
+    button {
+    height: 60px;
+    width: 60px;
+    display: grid;
+    place-items: center;
+    background-color: rgb(175, 240, 236);
+    }
+
 }
 
+
+
 main {
-    min-height: calc(100dvh - var(--alturaHeader)); /*hace que el main ocupe el espacio restante de la pantalla*/
-    background-color: red;
+    min-height: calc(100dvh - var(-- --alturaHeader)); /*hace que el main ocupe el espacio restante de la pantalla*/
+    background-color: rgb(241, 167, 167);
+}
+
+.categorias {
+    height: 80px;
+    background-color: rgb(138, 226, 149);
+}
+
+.tiendas{
+    min-height: 300px;
+    background-color: rgb(143, 198, 223);
 }
